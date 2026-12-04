@@ -1,3 +1,5 @@
+Server infrastructure sponsored by [BlueServers](https://blueservers.com).
+
 # gta6-twitch-ccu-forecast-01
 
 [![make.fun · gta6-twitch-ccu-forecast-01](https://make.fun/badge/gta6-twitch-ccu-forecast-01.svg)](https://make.fun/bounty/gta6-twitch-ccu-forecast-01?utm_source=github&utm_medium=readme&utm_campaign=gta6-twitch-ccu-forecast-01)
